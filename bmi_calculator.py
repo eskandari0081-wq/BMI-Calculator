@@ -7,4 +7,4 @@ bmi = weight / (height ** 2)
 
 print("Your BMI is:", round(bmi, 2))
 
-print("BMI calculation completed successfully!")
+print("Thank you for using BMI Calculator!")
