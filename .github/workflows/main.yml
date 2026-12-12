@@ -1,3 +1,4 @@
+
 name: BMI Calculator Workflow
 
 on:
@@ -10,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Get repository code
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -18,11 +19,6 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Check Python version
-        run: python --version
-
-      - name: Check Python files
-        run: python -m compileall -q .
-
-      - name: Workflow completed
-        run: echo "BMI Calculator workflow executed successfully!"
+      - name: Run BMI Calculator
+        run: |
+          printf '70\n1.75\n' | python bmi_calculator.py
